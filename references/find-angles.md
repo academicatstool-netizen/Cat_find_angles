@@ -119,6 +119,12 @@ For each **big direction**:
 - Pick the recommended direction (the most central / highest-leverage starting
   point) and mark it ⭐. Usually put it first.
 
+### Distinctness self-check (before delivering)
+Scan the finished tree once more: collapse or replace any two directions that
+are paraphrases of each other, and drop any sub-angle that merely restates its
+parent. If de-duplication leaves fewer directions, ship the smaller honest set —
+that is always better than padded breadth.
+
 ---
 
 ## Anti-drift & anchoring rules
@@ -196,10 +202,10 @@ Deliver exactly this, and nothing else (no Stage 1/2 notes, no JSON):
 - Mark exactly ONE direction with ⭐ — the recommended starting point; put it `#1`.
 - **`<N>`** = number of big directions. **`<M>`** = total sub-angles across all
   directions. The footer's recommended line names the ⭐ direction.
-- **Titles, summaries and "why" notes → user's language. Search queries →
-  English** (academic search is English-dominated; English queries retrieve far
-  better). Keep proper nouns/domain terms verbatim. Honor an explicit request for
-  non-English queries.
+- **Titles, summaries and "why" notes → user's language. Search queries AND
+  keywords → English** (academic search is English-dominated; English retrieval
+  terms work far better). Keep proper nouns/domain terms verbatim. Honor an
+  explicit request for non-English queries.
 - Keep the trailing `---` footer on every delivery — it's the at-a-glance map.
 
 ---

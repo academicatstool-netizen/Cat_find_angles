@@ -46,10 +46,16 @@ directions immediately** — do not gate behind a setup menu.
 
 **You are a single Claude running a three-stage pipeline as three sequential
 reasoning passes in this one turn.** There are no sub-agents and no separate
-model calls. Stages 1–2 are **internal scratch — never show them to the user**;
-the only thing you deliver is the final directions tree in the fixed format
-below. Run the stages in order — skipping the early stages is what makes
-directions drift, so don't one-shot it.
+model calls. The Stage 1–2 working-out is **internal scratch — never print the
+raw decompose/expand JSON or your reasoning**; the only thing you deliver is the
+final directions tree in the fixed format below. (The header's `Core terms` and
+`Intent` line is part of that tree — surfacing those two is fine; the rest of
+Stages 1–2 stays hidden.) Run the stages in order — skipping the early stages is
+what makes directions drift, so don't one-shot it.
+
+If the user already gave a **constraint** (a year range, discipline, population,
+method) or half-formed angle, let it **bias the whole tree** — keep every
+direction inside that constraint rather than offering the unconstrained field.
 
 Follow the full method in `references/find-angles.md`. In short:
 
@@ -63,6 +69,10 @@ Follow the full method in `references/find-angles.md`. In short:
 3. **Build directions** — produce **4–8 big directions × 4–7 sub-angles**,
    each anchored to a core term or cluster anchor, each genuinely distinct, each
    carrying a real academic search query. Mark the single best one ⭐.
+4. **Distinctness self-check** *(internal)* — before delivering, scan the tree
+   and collapse or replace any two directions that are paraphrases of each other,
+   and drop any sub-angle that just restates its parent. If removing duplicates
+   leaves fewer directions, that's correct — ship the smaller honest set.
 
 Then deliver only the tree.
 
@@ -116,10 +126,10 @@ direction with ⭐ (the recommended one — usually `#1`; put it first).
 directions; the recommended line names the ⭐ direction.
 
 **Language:** write the **titles, summaries, and "why" notes in the user's
-language**, but keep every **`🔍` search query in English** — academic databases
-are English-dominated, so English queries retrieve far better. Keep proper nouns
-and domain terms verbatim (`gradient descent`, `p53`, `CRISPR`). If the user
-explicitly wants non-English queries, follow that instead.
+language**, but keep every **`🔍` search query and the `Keywords` in English** —
+academic databases are English-dominated, so English retrieval terms work far
+better. Keep proper nouns and domain terms verbatim (`gradient descent`, `p53`,
+`CRISPR`). If the user explicitly wants non-English queries, follow that instead.
 
 ## Non-negotiables
 

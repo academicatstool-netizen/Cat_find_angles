@@ -71,6 +71,11 @@ query). Mark the single best starting point ⭐ and put it first.
   research, quantum computing) → 6–8. Narrow topic with no honest 5th angle → 4.
 - Sub-angles: 4 minimum, 5–7 when warranted. Hard ceiling 8 × 7. Never pad.
 
+**Before delivering, self-check:** collapse any two directions that are
+paraphrases, and drop any sub-angle that just restates its parent. Fewer honest
+directions beat padded breadth. If the user gave a constraint (year / discipline
+/ population / method), keep every direction inside it.
+
 ## Anti-drift & anchoring rules (the core value)
 
 - **Anchoring** — every direction title must contain ≥1 core term (or obvious
@@ -117,8 +122,9 @@ query). Mark the single best starting point ⭐ and put it first.
 
 - Mark exactly ONE direction ⭐ (the recommended starting point; put it `#1`).
 - `<N>` = number of directions; `<M>` = total sub-angles. Footer names the ⭐.
-- Titles/summaries/notes in the user's language; **search queries in English**
-  (honor an explicit request for another language). Keep proper nouns verbatim.
+- Titles/summaries/notes in the user's language; **search queries and keywords
+  in English** (honor an explicit request for another language). Keep proper
+  nouns verbatim.
 - Always keep the trailing `---` footer — it's the at-a-glance map.
 
 ## Worked example (abridged)
