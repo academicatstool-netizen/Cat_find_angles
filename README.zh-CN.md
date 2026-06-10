@@ -41,6 +41,10 @@
 
 ## 🎬 演示
 
+<div align="center">
+<img src="assets/findAngles_large.gif" alt="Find Angles 实际运行" width="100%">
+</div>
+
 > *「帮我找 XR experience 的研究方向。」*
 
 它在内部跑一条三段式管线（拆解 → 扩展 → 构建），返回一棵**固定格式的方向树**——无论哪个模型运行，形状都一样：

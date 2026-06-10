@@ -41,6 +41,10 @@
 
 ## 🎬 Demo
 
+<div align="center">
+<img src="assets/findAngles_large.gif" alt="Find Angles in action" width="100%">
+</div>
+
 > *"find angles for XR experience"*
 
 It runs a three-stage pipeline internally (decompose → expand → build) and returns a **fixed-shape directions tree** — the same shape no matter which model runs it:
