@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文**
 
-<img src="assets/logo.png" alt="AcademiCats · Find Angles" width="96">
+<img src="assets/cover-zh.png" alt="AcademiCats · Find Angles" width="100%">
 
 <br>
 
