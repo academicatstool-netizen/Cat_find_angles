@@ -41,27 +41,27 @@
 
 ## 🎬 演示
 
-> *「我想研究 AR 游戏与玩家投入，但不确定该从哪个角度切入。」*
+> *「帮我找 XR experience 的研究方向。」*
 
 它在内部跑一条三段式管线（拆解 → 扩展 → 构建），返回一棵**固定格式的方向树**——无论哪个模型运行，形状都一样：
 
-> ## 🧭 研究方向：AR 游戏与玩家投入
+> ## 🧭 研究方向：XR experience
 >
-> **核心词：** AR 游戏 · 增强现实 · 玩家投入 · **意图：** 探索型
+> **核心词：** XR experience · extended reality · user experience · **意图：** 探索型
 >
-> ### 1. AR 游戏中的投入机制 ⭐
-> AR 特有的要素（空间临场感、具身性）如何驱动玩家投入。
-> **关键词：** augmented reality · presence · flow · engagement
-> 🔍 `augmented reality games player engagement presence flow`
-> - **1a · 空间临场感与沉浸** —— 分离出 AR 特有的投入驱动因素 · 🔍 `augmented reality games spatial presence immersion`
-> - **1b · AR 游玩中的心流状态** —— 检验 AR 维持心流是否与屏幕游戏不同 · 🔍 `augmented reality games flow state player`
-> - **1c · AR 投入度的测量** —— 哪些量表能有效刻画它 · 🔍 `player engagement questionnaire augmented reality validation`
+> ### 1. XR 用户体验的测量 ⭐
+> 如何有效刻画扩展现实中的用户体验——临场感、舒适度、可用性。
+> **关键词：** extended reality · user experience · presence · questionnaire
+> 🔍 `extended reality user experience measurement presence`
+> - **1a · 临场感与沉浸的测量** —— 分离出 XR 特有的体验驱动因素 · 🔍 `extended reality presence immersion questionnaire`
+> - **1b · 晕动症与舒适度** —— XR 中最主要的体验失败模式 · 🔍 `extended reality cybersickness comfort user experience`
+> - **1c · 标准化 XR 体验量表** —— 哪些量表能有效刻画它 · 🔍 `extended reality user experience questionnaire validation`
 >
-> ### 2. 基于位置的 AR 游戏与投入
+> ### 2. 博物馆与文化遗产中的 XR 体验
 > …
 >
 > ---
-> 🧭 6 条方向 · 26 个子角度 · 推荐 ⭐ #1 →「AR 游戏中的投入机制」· 把任意 🔍 查询粘进 Paper Search 或数据库
+> 🧭 6 条方向 · 26 个子角度 · 推荐 ⭐ #1 →「XR 用户体验的测量」· 把任意 🔍 查询粘进 Paper Search 或数据库
 
 每个标题都带着你的核心词；没有任何一条飘到不相关的领域；而**「把 1b 粘进 Paper Search」**就能开始为这个角度拉真实论文。
 

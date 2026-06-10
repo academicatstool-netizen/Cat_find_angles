@@ -41,27 +41,27 @@
 
 ## 🎬 Demo
 
-> *"I want to research AR games and player engagement but I'm not sure what angle to take."*
+> *"find angles for XR experience"*
 
 It runs a three-stage pipeline internally (decompose → expand → build) and returns a **fixed-shape directions tree** — the same shape no matter which model runs it:
 
-> ## 🧭 Research directions for: AR games and player engagement
+> ## 🧭 Research directions for: XR experience
 >
-> **Core terms:** AR games · augmented reality · player engagement · **Intent:** exploratory
+> **Core terms:** XR experience · extended reality · user experience · **Intent:** exploratory
 >
-> ### 1. Engagement mechanisms in AR games ⭐
-> How AR-specific features (spatial presence, embodiment) drive player engagement.
-> **Keywords:** augmented reality · presence · flow · engagement
-> 🔍 `augmented reality games player engagement presence flow`
-> - **1a · Spatial presence & immersion** — isolates the AR-specific driver · 🔍 `augmented reality games spatial presence immersion`
-> - **1b · Flow states in AR play** — tests whether AR sustains flow differently · 🔍 `augmented reality games flow state player`
-> - **1c · Measuring AR engagement** — which scales validly capture it · 🔍 `player engagement questionnaire augmented reality validation`
+> ### 1. Measuring XR user experience ⭐
+> How to validly capture user experience in extended reality — presence, comfort, usability.
+> **Keywords:** extended reality · user experience · presence · questionnaire
+> 🔍 `extended reality user experience measurement presence`
+> - **1a · Presence & immersion measures** — isolates the XR-specific driver of experience · 🔍 `extended reality presence immersion questionnaire`
+> - **1b · Cybersickness & comfort** — the dominant UX failure mode in XR · 🔍 `extended reality cybersickness comfort user experience`
+> - **1c · Standardized XR UX questionnaires** — which scales validly capture it · 🔍 `extended reality user experience questionnaire validation`
 >
-> ### 2. Location-based AR games and engagement
+> ### 2. XR experience in museums & cultural heritage
 > …
 >
 > ---
-> 🧭 6 directions · 26 sub-angles · recommended ⭐ #1 → "Engagement mechanisms in AR games" · paste any 🔍 query into Paper Search or a database
+> 🧭 6 directions · 26 sub-angles · recommended ⭐ #1 → "Measuring XR user experience" · paste any 🔍 query into Paper Search or a database
 
 Every title carries one of your core terms; nothing drifts into an unrelated field; and **"paste 1b into Paper Search"** is all it takes to start pulling real papers for that angle.
 
