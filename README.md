@@ -22,8 +22,8 @@
 
 ---
 
-> ### 🪶 This is the **lite, open-source edition** of [**AcademiCats**](https://academicats.com) — now in free open beta
-> The full product at **[academicats.com](https://academicats.com)** is an AI research workbench that takes you from *finding* a direction all the way through *searching, reading, writing, and self-review*. This skill is a free, self-contained slice of the very first step — turning a topic into directions — that you can run on your own AI: Claude, ChatGPT, or DeepSeek.
+> ### 🪶 A free, open-source **preview** of a capability coming to [**AcademiCats**](https://academicats.com)
+> **Note:** unlike the other skills in this family, direction-finding **isn't in the current AcademiCats product yet** — it's planned for a future official release. This open skill is an early, self-contained version of that first step — turning a topic into research directions — that you can already run today on your own AI: Claude, ChatGPT, or DeepSeek.
 
 ---
 
@@ -90,9 +90,9 @@ Restart Claude Code, then just ask — *"help me find research directions for �
 
 ## 💙 What's inside
 
-A three-stage pipeline — **decompose → expand → build directions** — distilled from the same "Query Understanding" engine behind the full product, run as sequential reasoning passes in one turn.
+A three-stage pipeline — **decompose → expand → build directions** — a preview of the "Query Understanding" engine we're building into the full product, run as sequential reasoning passes in one turn.
 
-|  | Find Angles (this skill) | [AcademiCats full product →](https://academicats.com) |
+|  | Find Angles (this skill) | [AcademiCats *(planned)* →](https://academicats.com) |
 |---|:---:|:---:|
 | ⚡ **Speed** | seconds (one model pass) | seconds — streamed, per-direction |
 | Anchored, drift-free directions | ✅ | ✅ |

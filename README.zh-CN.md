@@ -22,8 +22,8 @@
 
 ---
 
-> ### 🪶 这是 [**AcademiCats**](https://academicats.com) 的**开源轻量版**（正式版现处公测，免费试用）
-> 完整产品在 **[academicats.com](https://academicats.com)** —— 一个 AI 研究工作台，带你从*找方向*一路走到*检索、阅读、写作、自审*。本 skill 把整条工作流的**第一步**——把主题拆成方向——免费开源，自包含、可直接在你自己的 AI 上运行：Claude、ChatGPT 或 DeepSeek 皆可。
+> ### 🪶 这是 [**AcademiCats**](https://academicats.com) **未来正式版能力的开源预览**
+> **说明：** 与家族里其他 skill 不同，「找方向」这一能力**目前的 AcademiCats 产品里还没有**——它计划在未来的正式版中上线。本开源 skill 是这一步（把主题拆成研究方向）的早期、自包含版本，你现在就能直接在自己的 AI 上运行：Claude、ChatGPT 或 DeepSeek 皆可。
 
 ---
 
@@ -90,9 +90,9 @@ git clone https://github.com/academicatstool-netizen/Cat_find_angles.git ~/.clau
 
 ## 💙 内部构造
 
-一条三段式管线 —— **拆解 → 扩展 → 构建方向** —— 提炼自完整产品背后同一套「Query Understanding」引擎，在一轮里作为顺序推理逐段执行。
+一条三段式管线 —— **拆解 → 扩展 → 构建方向** —— 是我们正在为完整产品打造的「Query Understanding」引擎的预览，在一轮里作为顺序推理逐段执行。
 
-|  | Find Angles（本 skill） | [AcademiCats 完整产品 →](https://academicats.com) |
+|  | Find Angles（本 skill） | [AcademiCats *(规划中)* →](https://academicats.com) |
 |---|:---:|:---:|
 | ⚡ **速度** | 数秒（一次模型推理） | 数秒 —— 流式、逐方向 |
 | 锚定、不跑题的方向 | ✅ | ✅ |
