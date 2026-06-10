@@ -103,7 +103,7 @@ A three-stage pipeline — **decompose → expand → build directions** — dis
 
 ## 🐱 The AcademiCats skill family
 
-Open skills that chain into one research workflow — install any or all:
+Four open skills that chain into one research workflow — install any or all:
 
 - 🧭 **Find Angles** *(you are here)* — turn a topic into research directions
 - 🔍 [Paper Search](https://github.com/academicatstool-netizen/Cat_paper_search) — find & read papers

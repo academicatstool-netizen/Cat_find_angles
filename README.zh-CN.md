@@ -101,16 +101,16 @@ git clone https://github.com/academicatstool-netizen/Cat_find_angles.git ~/.clau
 | 方向历史保存 | — | ✅ |
 | 精致的网页与移动端 | — | ✅ |
 
-## 🐱 AcademiCats skill 家族
+## 🐱 AcademiCats 技能家族
 
-可串成一条完整研究工作流的开源 skill —— 按需安装：
+四个开源 skill，串起一条完整的研究工作流——按需安装其一或全部：
 
-- 🧭 **Find Angles** *(你在这里)* —— 把主题变成研究方向
-- 🔍 [Paper Search](https://github.com/academicatstool-netizen/Cat_paper_search) —— 找文献、读文献
-- ✍️ [Synthesis Lab](https://github.com/academicatstool-netizen/Cat_synthesis_lab) —— 用你的来源写出有据可循的文稿
-- 🧪 [Paper Review](https://github.com/academicatstool-netizen/Cat_paper_review) —— 给你自己的草稿做同行评审
+- 🧭 **Find Angles** *（你在这里）* —— 把主题变成研究方向
+- 🔍 [论文检索](https://github.com/academicatstool-netizen/Cat_paper_search) —— 找文献、读文献
+- ✍️ [文献写作台](https://github.com/academicatstool-netizen/Cat_synthesis_lab) —— 用你的文献写出有据可查的成稿
+- 🧪 [模拟同行评审](https://github.com/academicatstool-netizen/Cat_paper_review) —— 对你自己的草稿做同行评审
 
-**一次装齐** —— 克隆任意一个仓库，然后运行 `bash install.sh`。
+**一次装齐** —— clone 任意一个仓库后运行 `bash install.sh`。
 
 ## 🙋 常见问题
 
