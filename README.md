@@ -74,7 +74,7 @@ Pick whichever AI you use; each setup takes under a minute.
 **🖥️ Claude Code** — runs locally, triggers itself
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/jy1529098645-gif/Cat_find_angles.git ~/.claude/skills/find-angles
+git clone https://github.com/academicatstool-netizen/Cat_find_angles.git ~/.claude/skills/find-angles
 ```
 Restart Claude Code, then just ask — *"help me find research directions for …"*
 
@@ -106,9 +106,9 @@ A three-stage pipeline — **decompose → expand → build directions** — dis
 Open skills that chain into one research workflow — install any or all:
 
 - 🧭 **Find Angles** *(you are here)* — turn a topic into research directions
-- 🔍 [Paper Search](https://github.com/jy1529098645-gif/Cat_paper_search) — find & read papers
-- ✍️ [Synthesis Lab](https://github.com/jy1529098645-gif/Cat_synthesis_lab) — write grounded papers from your sources
-- 🧪 [Paper Review](https://github.com/jy1529098645-gif/Cat_paper_review) — peer-review your own draft
+- 🔍 [Paper Search](https://github.com/academicatstool-netizen/Cat_paper_search) — find & read papers
+- ✍️ [Synthesis Lab](https://github.com/academicatstool-netizen/Cat_synthesis_lab) — write grounded papers from your sources
+- 🧪 [Paper Review](https://github.com/academicatstool-netizen/Cat_paper_review) — peer-review your own draft
 
 **Install all at once** — clone any one repo, then run `bash install.sh`.
 

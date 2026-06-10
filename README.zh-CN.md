@@ -74,7 +74,7 @@
 **🖥️ Claude Code** —— 本地运行，自动触发
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/jy1529098645-gif/Cat_find_angles.git ~/.claude/skills/find-angles
+git clone https://github.com/academicatstool-netizen/Cat_find_angles.git ~/.claude/skills/find-angles
 ```
 重启 Claude Code，然后直接问 —— *「帮我找一下……的研究方向」*
 
@@ -106,9 +106,9 @@ git clone https://github.com/jy1529098645-gif/Cat_find_angles.git ~/.claude/skil
 可串成一条完整研究工作流的开源 skill —— 按需安装：
 
 - 🧭 **Find Angles** *(你在这里)* —— 把主题变成研究方向
-- 🔍 [Paper Search](https://github.com/jy1529098645-gif/Cat_paper_search) —— 找文献、读文献
-- ✍️ [Synthesis Lab](https://github.com/jy1529098645-gif/Cat_synthesis_lab) —— 用你的来源写出有据可循的文稿
-- 🧪 [Paper Review](https://github.com/jy1529098645-gif/Cat_paper_review) —— 给你自己的草稿做同行评审
+- 🔍 [Paper Search](https://github.com/academicatstool-netizen/Cat_paper_search) —— 找文献、读文献
+- ✍️ [Synthesis Lab](https://github.com/academicatstool-netizen/Cat_synthesis_lab) —— 用你的来源写出有据可循的文稿
+- 🧪 [Paper Review](https://github.com/academicatstool-netizen/Cat_paper_review) —— 给你自己的草稿做同行评审
 
 **一次装齐** —— 克隆任意一个仓库，然后运行 `bash install.sh`。
 
