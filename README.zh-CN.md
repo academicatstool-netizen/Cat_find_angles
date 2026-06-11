@@ -14,8 +14,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-13C2C2.svg)](LICENSE)
 &nbsp;[![Claude](https://img.shields.io/badge/Claude-13C2C2.svg)](https://claude.com/claude-code)
-&nbsp;[![ChatGPT](https://img.shields.io/badge/ChatGPT-13C2C2.svg)](https://chatgpt.com)
-&nbsp;[![DeepSeek](https://img.shields.io/badge/DeepSeek-13C2C2.svg)](https://chat.deepseek.com)
+&nbsp;[![Codex](https://img.shields.io/badge/Codex-13C2C2.svg)](https://github.com/openai/codex)
 &nbsp;[![Full product](https://img.shields.io/badge/完整产品-academicats.com-13C2C2.svg)](https://academicats.com)
 
 </div>
@@ -23,7 +22,7 @@
 ---
 
 > ### 🪶 这是 [**AcademiCats**](https://academicats.com) **未来正式版能力的开源预览**
-> **说明：** 与家族里其他 skill 不同，「找方向」这一能力**目前的 AcademiCats 产品里还没有**——它计划在未来的正式版中上线。本开源 skill 是这一步（把主题拆成研究方向）的早期、自包含版本，你现在就能直接在自己的 AI 上运行：Claude、ChatGPT 或 DeepSeek 皆可。
+> **说明：** 与家族里其他 skill 不同，「找方向」这一能力**目前的 AcademiCats 产品里还没有**——它计划在未来的正式版中上线。本开源 skill 是这一步（把主题拆成研究方向）的早期、自包含版本，你现在就能直接在自己的 AI 上运行：Claude 或 Codex 皆可。
 
 ---
 
@@ -84,9 +83,9 @@ git clone https://github.com/academicatstool-netizen/Cat_find_angles.git ~/.clau
 
 **🌐 Claude（网页 / 桌面端）** —— 下载 **[`find-angles.skill`](find-angles.skill)**，在 **Settings → Capabilities → Skills** 里上传。任意对话中即可使用。
 
-**🤖 ChatGPT** —— 打开 **[`PORTABLE_PROMPT.md`](PORTABLE_PROMPT.md)**，粘进 **Custom GPT** 的 *Instructions*（或直接作为第一条消息发送）。然后发你的主题。
+**💻 Codex / 任意编码 agent** —— 克隆仓库，把 agent 指向 **`SKILL.md`**，它会按和 Claude Code 相同的说明运行。纯推理，无需安装。然后发你的主题。
 
-**💬 DeepSeek / 任意其他模型** —— 把 **[`PORTABLE_PROMPT.md`](PORTABLE_PROMPT.md)** 作为 **system prompt**（或第一条消息）粘贴。然后发你的主题。
+**💬 任意其他模型** —— 把 **[`PORTABLE_PROMPT.md`](PORTABLE_PROMPT.md)** 作为 **system prompt**（或第一条消息）粘贴。然后发你的主题。
 
 > ✅ **无需联网** —— Find Angles 是纯推理，任何模型在线离线都能完整运行。你给主题，它从不需要去查任何东西。
 
@@ -118,10 +117,10 @@ git clone https://github.com/academicatstool-netizen/Cat_find_angles.git ~/.clau
 
 ## 🙋 常见问题
 
-- **这些文件都是干嘛的？** 上面三条路任选其一即可 —— git clone（Claude Code）、`.skill` 文件（Claude 网页/桌面）、或 `PORTABLE_PROMPT.md`（ChatGPT/DeepSeek）。`SKILL.md` 和 `references/` 是助手自动加载的内部文件，无需打开。
+- **这些文件都是干嘛的？** 上面三条路任选其一即可 —— git clone（Claude Code）、`.skill` 文件（Claude 网页/桌面）、或 `PORTABLE_PROMPT.md`（任意其他模型）。`SKILL.md` 和 `references/` 是助手自动加载的内部文件，无需打开。
 - **没触发？** 安装后重启 Claude Code，把消息写成任务式 —— *「帮我找……的研究方向」*、*「……这个题目能从哪些角度切入」*。
 - **它会找论文吗？** 不会 —— 它梳理*方向*，并为每个方向给你一条搜索查询。配合 **Paper Search** 即可把任意方向的真实论文拉出来。
-- **用哪个模型？** 任意强模型都行 —— Claude Sonnet/Opus、GPT‑4o/o 系列、或 DeepSeek‑V3/R1 效果最好。
+- **用哪个模型或 agent？** Claude（Sonnet/Opus）配 Claude Code 或 Codex 效果最好——任何其他够强的模型都能用便携提示运行。
 - **隐私 & 免费？** 它跑在你自己的 AI 上 —— 无需账号、不向我们发送任何数据、也不需要联网。
 
 <div align="center">

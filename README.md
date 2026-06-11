@@ -14,8 +14,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-13C2C2.svg)](LICENSE)
 &nbsp;[![Claude](https://img.shields.io/badge/Claude-13C2C2.svg)](https://claude.com/claude-code)
-&nbsp;[![ChatGPT](https://img.shields.io/badge/ChatGPT-13C2C2.svg)](https://chatgpt.com)
-&nbsp;[![DeepSeek](https://img.shields.io/badge/DeepSeek-13C2C2.svg)](https://chat.deepseek.com)
+&nbsp;[![Codex](https://img.shields.io/badge/Codex-13C2C2.svg)](https://github.com/openai/codex)
 &nbsp;[![Full product](https://img.shields.io/badge/full%20product-academicats.com-13C2C2.svg)](https://academicats.com)
 
 </div>
@@ -23,7 +22,7 @@
 ---
 
 > ### 🪶 A free, open-source **preview** of a capability coming to [**AcademiCats**](https://academicats.com)
-> **Note:** unlike the other skills in this family, direction-finding **isn't in the current AcademiCats product yet** — it's planned for a future official release. This open skill is an early, self-contained version of that first step — turning a topic into research directions — that you can already run today on your own AI: Claude, ChatGPT, or DeepSeek.
+> **Note:** unlike the other skills in this family, direction-finding **isn't in the current AcademiCats product yet** — it's planned for a future official release. This open skill is an early, self-contained version of that first step — turning a topic into research directions — that you can already run today on your own AI: Claude or Codex.
 
 ---
 
@@ -84,9 +83,9 @@ Restart Claude Code, then just ask — *"help me find research directions for �
 
 **🌐 Claude (web / desktop app)** — download **[`find-angles.skill`](find-angles.skill)**, then upload it under **Settings → Capabilities → Skills**. Ask in any chat.
 
-**🤖 ChatGPT** — open **[`PORTABLE_PROMPT.md`](PORTABLE_PROMPT.md)** and paste it into a **Custom GPT**'s *Instructions* (or just send it as your first message). Then send your topic.
+**💻 Codex / any coding agent** — clone the repo and point the agent at **`SKILL.md`**; it follows the same instructions as Claude Code. Pure reasoning, nothing to install. Then send your topic.
 
-**💬 DeepSeek / any other model** — paste **[`PORTABLE_PROMPT.md`](PORTABLE_PROMPT.md)** as the **system prompt** (or first message). Then send your topic.
+**💬 Any other model** — paste **[`PORTABLE_PROMPT.md`](PORTABLE_PROMPT.md)** as the **system prompt** (or first message). Then send your topic.
 
 > ✅ **No web access needed** — Find Angles is pure reasoning, so it runs fully on any model, online or off. You bring the topic; it never needs to look anything up.
 
@@ -118,10 +117,10 @@ Four open skills that chain into one research workflow — install any or all:
 
 ## 🙋 FAQ
 
-- **What are all these files?** Use just one path above — a git clone (Claude Code), the `.skill` file (Claude web/desktop), or `PORTABLE_PROMPT.md` (ChatGPT/DeepSeek). `SKILL.md` and `references/` are internals your assistant loads for you — no need to open them.
+- **What are all these files?** Use just one path above — a git clone (Claude Code), the `.skill` file (Claude web/desktop), or `PORTABLE_PROMPT.md` (any other model). `SKILL.md` and `references/` are internals your assistant loads for you — no need to open them.
 - **It didn't trigger?** Restart Claude Code after installing, and phrase your message as a task — *"find research directions for …"*, *"what angles can I take on …"*.
 - **Does it find papers?** No — it maps *directions* and hands you a search query for each. Pair it with **Paper Search** to pull the real papers for any direction.
-- **Which model?** Any strong model works — Claude Sonnet/Opus, GPT‑4o/o‑series, or DeepSeek‑V3/R1 give the best results.
+- **Which model or agent?** Claude (Sonnet/Opus) via Claude Code or Codex give the best results — any other capable model can run the portable prompt.
 - **Private & free?** It runs on your own AI — no account, nothing sent to us, no web access required.
 
 <div align="center">
